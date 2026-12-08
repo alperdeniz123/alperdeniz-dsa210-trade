@@ -1,0 +1,325 @@
+date,time,restaurant,amount_try,status,category,late_night,items,source_image
+2023-03-04,19:01,Packet Burger,95.00,delivered,restaurant,0,Süper 3'lü Menü,IMG_3730
+2023-03-12,15:25,Packet Burger,95.00,delivered,restaurant,0,Süper 3'lü Menü,IMG_3730
+2023-03-26,16:09,Packet Burger,202.50,delivered,restaurant,0,"Süper 3'lü Menü, Caramelize Onion Burger (115 gr.), Pepsi (33 cl.)",IMG_3730
+2023-04-01,13:48,Packet Burger,95.00,delivered,restaurant,0,Süper 3'lü Menü,IMG_3730
+2023-04-22,13:29,Domino's Pizza,189.99,delivered,restaurant,0,"2 Orta Boy Cazip Pizzalar, Sarımsaklı Ekmek",IMG_3730
+2023-05-26,19:30,Tantunya,190.00,delivered,restaurant,0,"Ekmek Arası Et Tantuni, Barbekü Soslu Ekmek Arası Et Tantuni, Ayran (1 L.)",IMG_3729
+2023-05-27,14:06,Tadım Kebap,170.00,delivered,restaurant,0,"Lahmacun, Ayran (30 cl.)",IMG_3729
+2023-05-29,19:31,Salash Burger,301.26,delivered,restaurant,0,Coca-Cola Fırsatı (Salash Burger),IMG_3729
+2023-06-04,19:47,Packet Burger,96.00,delivered,restaurant,0,Süper 2'li Menü,IMG_3729
+2023-06-24,13:41,Packet Burger,104.00,delivered,restaurant,0,Süper 3'lü Menü,IMG_3729
+2023-08-13,15:39,Packet Burger,109.00,delivered,restaurant,0,Süper 2'li Menü,IMG_3728
+2023-08-19,18:23,Packet Burger,325.00,delivered,restaurant,0,"Caramelize Onion Burger (170 gr.), Süper 2'li Menü",IMG_3728
+2023-09-16,13:54,Packet Burger,130.00,delivered,restaurant,0,Süper 2'li Menü,IMG_3728
+2023-09-16,20:52,Tantunya,375.00,delivered,restaurant,0,"Ekmek Arası Et Tantuni, Ekmek Arası Tavuk Tantuni, Ayran (1 L.)",IMG_3728
+2023-11-02,01:01,Pizza Bulls,348.00,delivered,restaurant,1,2 Adet Orta Boy Pizza + İçecek (1 L.) + Sos (484 + 484),IMG_3728
+2023-12-09,15:58,Pilavcı İbo,103.00,delivered,restaurant,0,"Bol Tavuklu Pilav, Ayran (25 cl.)",IMG_3727
+2024-01-03,18:23,Popeyes,195.00,delivered,restaurant,0,Maxi XL Menü,IMG_3727
+2024-01-04,16:55,Öz Tatbak Pide & Lahmacun,297.99,delivered,restaurant,0,"Kıymalı Kaşarlı Lahmacun, Kıymalı Kaşarlı Lahmacun",IMG_3727
+2024-01-07,21:58,Popeyes,355.00,delivered,restaurant,0,Coca-Cola Fırsatı (3 Kişilik Fanatik Kova),IMG_3727
+2024-01-08,18:37,Burger King,200.00,delivered,restaurant,0,Benim İkilim,IMG_3727
+2024-01-24,21:29,Starbucks Coffee,279.99,delivered,restaurant,0,"Iced Caramel Macchiato, Caffè Latte",IMG_3726
+2024-01-29,20:21,Packet Burger,780.00,delivered,restaurant,0,"Süper 3'lü Menü, Türk Usulü Burger, Dana Füme Burger",IMG_3726
+2024-02-05,21:56,Packet Burger,175.00,delivered,restaurant,0,Süper 3'lü Menü,IMG_3726
+2024-02-22,19:54,Popeyes,390.00,delivered,restaurant,0,Coca-Cola Fırsatı (3 Kişilik Fanatik Kova),IMG_3726
+2024-02-25,16:15,Burger King,527.00,delivered,restaurant,0,3'lü Big King® Fırsatı,IMG_3726
+2024-02-27,20:16,KFC,180.00,delivered,restaurant,0,2 KFC Tavuk Burger Ekonomik Menü,IMG_3724
+2024-02-28,20:04,Komagene Etsiz Çiğ Köfte,220.00,delivered,restaurant,0,Doritos'lu Ultra Mega Dürüm Menü,IMG_3724
+2024-02-29,21:45,KFC,180.00,delivered,restaurant,0,2 KFC Tavuk Burger Ekonomik Menü,IMG_3724
+2024-03-04,19:46,Popeyes,440.00,delivered,restaurant,0,"Yemeksepeti Özel 2 Kişilik Ekonomik Menü, Yemeksepeti Özel 2 Kişilik Ekono...",IMG_3724
+2024-03-06,19:11,Popeyes,230.00,delivered,restaurant,0,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,IMG_3724
+2024-03-10,21:43,Popeyes,215.00,delivered,restaurant,0,2 Kişilik Ekonomix Karışık Kova Menü,IMG_3723
+2024-03-11,20:29,Popeyes,460.00,delivered,restaurant,0,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,IMG_3723
+2024-03-13,21:23,Popeyes,460.00,delivered,restaurant,0,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,IMG_3723
+2024-03-20,16:50,KFC,210.00,delivered,restaurant,0,2 KFC Tavuk Burger Ekonomik Menü,IMG_3723
+2024-04-02,20:43,McDonald's,260.00,delivered,restaurant,0,Big Mac® Menü,IMG_3723
+2024-04-05,13:44,Öz Tatbak Pide & Lahmacun,203.99,delivered,restaurant,0,"Antep Lahmacun, Ayran (28.5 cl.), Lahmacun",IMG_3722
+2024-04-13,15:58,Terra Pizza - Pizza Pizza,830.00,delivered,restaurant,0,"Füme Kaburgalı (Büyük), Bol Bol (Büyük)",IMG_3722
+2024-04-17,12:53,Burger King,221.00,delivered,restaurant,0,"Big King® Menü, Ranch Sos",IMG_3722
+2024-04-20,12:31,Yemeksepeti Market; Aydınlı (İstanbul),451.22,delivered,market,0,"Erikli Premium Pet Şişe Su 750 ml, Sushida Philadelphia Roll 205 g, Indomi...",IMG_3722
+2024-04-20,18:43,KFC,352.00,delivered,restaurant,0,Şampiyonlar Kovası,IMG_3722
+2024-04-21,00:21,Yemeksepeti Market; Aydınlı (İstanbul),255.14,delivered,market,1,Sushida California Roll Sushi 205 g,IMG_3721
+2024-04-21,13:32,Domino's Pizza,169.00,delivered,restaurant,0,Büyük Boy Cazip Pizzalar,IMG_3721
+2024-04-24,21:15,Yemeksepeti Market; Aydınlı (İstanbul),308.53,delivered,market,0,"Haribo Keyif Paketi 357 g, Snickers Yer Fıstıklı Çikolata 50 g, Beyoğlu Gazozu Kl...",IMG_3721
+2024-04-25,21:09,Yemeksepeti Market; Aydınlı (İstanbul),374.59,delivered,market,0,"Sushida Tokyo Mix Sushi 190 g, Omo Sıvı Deterjan Active Cold Power Beyazlar ve...",IMG_3721
+2024-04-29,20:46,Komagene Etsiz Çiğ Köfte,104.00,delivered,restaurant,0,Doritos'lu Mega Çiğ Köfte Dürüm Menü,IMG_3721
+2024-05-02,15:10,Popeyes,237.00,delivered,restaurant,0,Maxi XL Menü,IMG_3720
+2024-05-04,12:24,Popeyes,601.00,delivered,restaurant,0,"Yemeksepeti Özel 2 Kişilik Ekonomik Menü, Yemeksepeti Özel 2 Kişilik Ekono...",IMG_3720
+2024-05-06,21:38,McDonald's,595.00,delivered,restaurant,0,"Gamer Menü, Gamer Menü, Ranch Sos",IMG_3720
+2024-05-09,18:30,Popeyes,167.65,delivered,restaurant,0,Maxi XL Menü,IMG_3720
+2024-05-13,18:49,Popeyes,202.00,delivered,restaurant,0,Maxi XL Menü,IMG_3720
+2024-05-14,20:32,Domino's Pizza,437.50,delivered,restaurant,0,"3 Adet Orta Süperix, Fuse Tea Şeftali (1 L.)",IMG_3718
+2024-05-20,19:41,Popeyes,208.00,delivered,restaurant,0,"Maxi XL Menü, Buffalo Sos",IMG_3718
+2024-05-22,18:31,McDonald's,275.00,delivered,restaurant,0,Gamer Menü,IMG_3718
+2024-05-23,21:15,Yemeksepeti Market; Aydınlı (İstanbul),632.34,delivered,market,0,"Uno Premium Susamlı Büyük Hamburger Ekmeği 4'lü 340 g, Milagro Şeker Doma...",IMG_3718
+2024-05-26,13:23,Popeyes,215.00,delivered,restaurant,0,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,IMG_3718
+2024-05-27,14:45,Subway,260.00,delivered,restaurant,0,,IMG_3717
+2024-05-28,19:35,McDonald's,250.00,delivered,restaurant,0,"Hesaplı Menü (Çıtır Kova Menü (2 kişilik)), Ranch Sos",IMG_3717
+2024-05-30,21:51,Komagene Etsiz Çiğ Köfte,154.00,delivered,restaurant,0,Mega Doy! Menü,IMG_3717
+2024-06-02,17:19,Popeyes,217.00,delivered,restaurant,0,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,IMG_3717
+2024-06-04,16:32,Öz Tatbak Pide & Lahmacun,496.00,delivered,restaurant,0,"İçi Bol Lahmacun, Ayran (1 L.), İçi Bol Lahmacun, Kıymalı Kaşarlı Lahmacun",IMG_3717
+2024-06-05,13:20,Paşa Döner,185.00,delivered,restaurant,0,Gurme Lavaş Döner Büyük (135 g) & Patates Menü,IMG_3716
+2024-06-06,19:59,Pizza Bulls,219.90,delivered,restaurant,0,Orta Boy Pizza + Kutu İçecek + Sos,IMG_3716
+2024-06-07,19:29,McDonald's,210.00,delivered,restaurant,0,Hesaplı Menü (Çıtır Kova Menü (2 kişilik)),IMG_3716
+2024-07-05,13:15,Packet Burger,230.00,delivered,restaurant,0,Süper 3'lü Menü,IMG_3716
+2024-07-13,12:36,Popeyes,232.00,delivered,restaurant,0,Maxi XL Menü,IMG_3716
+2024-08-03,15:20,Packet Burger,239.00,delivered,restaurant,0,"Süper 3'lü Menü, Ranch Sos",IMG_3715
+2024-08-03,21:17,Yakamoz Tantuni,219.99,delivered,restaurant,0,"Yarım Ekmek Arası Et Tantuni, Ayran (27,5 cl.)",IMG_3715
+2024-08-28,13:48,Packet Burger,230.00,delivered,restaurant,0,Süper 3'lü Menü,IMG_3715
+2024-09-26,14:06,McDonald's,270.00,delivered,restaurant,0,2'li McChicken Menü,IMG_3715
+2024-10-03,13:29,Şark Kebap,260.00,delivered,restaurant,0,Kuşbaşılı Kaşarlı Pide,IMG_3715
+2024-10-16,13:13,Popeyes,285.00,delivered,restaurant,0,Maxi XL Menü,IMG_3714
+2024-10-31,21:07,Köfteci Yusuf,220.00,delivered,restaurant,0,Köfte Menü (300 gr.),IMG_3714
+2024-11-02,13:40,Packet Burger,239.00,delivered,restaurant,0,"Süper 3'lü Menü, Ranch Sos",IMG_3714
+2024-11-11,21:42,Paşa Döner,440.00,delivered,restaurant,0,"Tam Ekmek (110 g), Eker Ayran (1 L)",IMG_3714
+2024-11-12,14:29,Burger King,200.00,delivered,restaurant,0,Benim İkilim,IMG_3714
+2024-11-17,20:26,Burger King,337.99,delivered,restaurant,0,Whopper® Menü,IMG_3713
+2024-11-29,19:01,McDonald's,445.99,delivered,restaurant,0,Coca-Cola Fırsatı (2'li Daba Daba Burger),IMG_3713
+2024-12-03,19:28,Köfteci Yusuf,349.00,delivered,restaurant,0,"Köfte & Sucuk Karışık Menü (300 gr.), Ayran (25 cl.)",IMG_3713
+2024-12-13,21:09,Burger King,315.99,delivered,restaurant,0,Yemeksepeti Özel 2'li Whopper® Fırsatı,IMG_3713
+2024-12-21,15:33,McDonald's,304.00,delivered,restaurant,0,"2'li Double Köfteburger Menü, Ballı Hardal Sos, Ranch Sos",IMG_3713
+2024-12-31,00:53,Yemeksepeti Market; Aydınlı (İstanbul),473.29,delivered,market,1,"Sırma Doğal Maden Suyu 1 L, Monster Ultra Şekersiz Enerji İçeceği 500 ml, Mo...",IMG_3712
+2025-01-03,20:28,Köfteci Yusuf,275.00,delivered,restaurant,0,Dört Dörtlük Tam Porsiyon Ekmek Arası Köfte Menü,IMG_3712
+2025-01-05,01:23,Paşa Döner,200.00,delivered,restaurant,1,Gurme Lavaş Döner Büyük (135 g) & Patates Menü,IMG_3712
+2025-01-05,15:25,Burger King,485.00,delivered,restaurant,0,Coca-Cola Fırsatı (Kral Fırsat),IMG_3712
+2025-01-06,19:13,Burger King,423.99,delivered,restaurant,0,Coca-Cola Fırsatı (Kral Fırsat),IMG_3712
+2025-01-07,17:54,Domino's Pizza,307.50,delivered,restaurant,0,2 Orta Boy Cazip Pizzalar,IMG_3711
+2025-01-18,17:23,Packet Burger,283.99,delivered,restaurant,0,"Caramelize Onion Burger, 7Up (33 cl)",IMG_3711
+2025-02-04,00:37,Paşa Döner,259.90,delivered,restaurant,1,Paşa Dürüm Orta Menü,IMG_3711
+2025-02-09,21:48,Köfteci Yusuf,202.00,delivered,restaurant,0,1.5 Porsiyon Köfte (300 gram),IMG_3711
+2025-02-18,18:09,Köfteci Yusuf,214.99,delivered,restaurant,0,Dört Dörtlük Tam Porsiyon Ekmek Arası Köfte Menü,IMG_3711
+2025-02-19,20:48,Burger King,300.00,delivered,restaurant,0,Papara Menü,IMG_3709
+2025-02-21,20:48,Papa John's Pizza,359.98,delivered,restaurant,0,2'li Çikolatalı Sufle,IMG_3709
+2025-02-25,22:44,Paşa Döner,200.00,delivered,restaurant,1,Gurme Lavaş Döner Büyük (135 g) & Patates Menü,IMG_3709
+2025-02-27,19:11,Köfteci Yusuf,220.00,delivered,restaurant,0,Dört Dörtlük Tam Porsiyon Ekmek Arası Köfte Menü,IMG_3709
+2025-03-01,20:29,Starbucks Coffee,680.00,delivered,restaurant,0,"Caffè Latte, Mini Cookies, Caffè Latte, Vanilla Latte",IMG_3709
+2025-03-01,21:30,Starbucks Coffee,680.00,delivered,restaurant,0,"Caffè Latte, Mini Cookies, Caffè Latte, Vanilla Latte",IMG_3708
+2025-03-12,00:19,Paşa Döner,260.00,delivered,restaurant,1,"Tam Ekmek (110 g) & Patates Menü, Eker Ayran (29 cl)",IMG_3708
+2025-03-19,12:29,Popeyes,335.00,delivered,restaurant,0,Maxi XL Menü,IMG_3708
+2025-03-21,11:49,Köfteci Yusuf,249.99,delivered,restaurant,0,Dört Dörtlük Yarım Porsiyon Ekmek Arası Sucuk Menü,IMG_3708
+2025-03-23,13:03,Pizza Bulls,249.90,delivered,restaurant,0,Orta Boy Pizza + Kutu İçecek + Sos,IMG_3708
+2025-03-27,19:09,Yemeksepeti Market; Aydınlı (İstanbul),272.33,delivered,market,0,"Red Bull Enerji İçeceği Şeftali 250 ml, Ülker Rulokat Fındıklı Gofret 170 g, Sush...",IMG_3707
+2025-03-29,14:16,Pidecim Furkan,453.00,delivered,restaurant,0,Kuşbaşılı Kaşarlı Pide,IMG_3707
+2025-03-31,14:00,Packet Burger,582.99,delivered,restaurant,0,"Süper 2'li Menü, Süper 3'lü Menü, Ranch Sos",IMG_3707
+2025-04-16,12:34,Donuts World Cafe,1600.00,delivered,restaurant,0,Karışık Donut (24'lü),IMG_3707
+2025-04-23,23:26,Pizza Bulls,249.90,delivered,restaurant,1,Orta Boy Pizza + Kutu İçecek + Sos,IMG_3707
+2025-04-27,14:08,Pizza Bulls,249.90,delivered,restaurant,0,Orta Boy Pizza + Kutu İçecek + Sos,IMG_3706
+2025-04-28,00:40,Maydonoz Döner,,delivered,restaurant,1,"Tavuk Döner Medium Dürüm Menü, Tavuk Döner Large Dürüm Menü",IMG_3706
+2025-04-28,20:08,Popeyes,320.00,delivered,restaurant,0,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,IMG_3706
+2025-04-30,13:08,McDonald's,250.00,delivered,restaurant,0,Big Mac® Menü,IMG_3706
+2025-04-30,21:38,Pizza Bulls,249.90,delivered,restaurant,0,Orta Boy Pizza + Kutu İçecek + Sos,IMG_3706
+2025-05-02,13:12,Burger King,664.99,delivered,restaurant,0,2'li Gurme Fırsatı,IMG_3704
+2025-05-06,12:33,Köfteci Yusuf,279.99,delivered,restaurant,0,Tam Porsiyon Ekmek Arası Köfte Menü,IMG_3704
+2025-05-08,21:27,Popeyes,330.00,delivered,restaurant,0,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,IMG_3704
+2025-05-10,20:09,Burger King,650.00,delivered,restaurant,0,2'li Gurme Fırsatı,IMG_3704
+2025-05-12,21:17,Domino's Pizza,370.00,delivered,restaurant,0,Algida Menüsü (Orta Boy Pizza),IMG_3704
+2025-05-13,12:39,Paşa Döner,234.90,delivered,restaurant,0,Algidalı Tam Menü,IMG_3702
+2025-05-13,22:00,Popeyes,335.00,delivered,restaurant,1,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,IMG_3702
+2025-05-14,21:49,Crescent Waffle's and Chocolate,375.99,delivered,restaurant,0,Antep Şöleni Waffle,IMG_3702
+2025-05-15,15:47,Burger King,324.99,delivered,restaurant,0,Whopper® Menü,IMG_3702
+2025-05-17,22:44,Paşa Döner,,delivered,restaurant,1,(card cut off in screenshot),IMG_3701
+2025-05-17,23:15,Yemeksepeti Market; Aydınlı (İstanbul),281.39,delivered,market,1,"Omo Sıvı Deterjan Active Cold Power Beyazlar ve Renkliler 910 ml, Çerezza Si...",IMG_3702
+2025-05-18,12:20,Starbucks Coffee,223.99,delivered,restaurant,0,Vanilla Latte,IMG_3701
+2025-05-23,21:20,Şark Kebap,450.00,cancelled,restaurant,0,"Tavuk Şiş Dürüm, Sütaş Ayran (30 cl.)",IMG_3701
+2025-05-23,21:54,Özseven Kebapçısı,350.00,delivered,restaurant,0,"Tavuk Şiş Dürüm, Ayran (27 cl.), Soda (20 cl.)",IMG_3701
+2025-05-25,12:08,Paşa Döner,225.00,delivered,restaurant,0,Gurme Lavaş Döner Büyük (135 g) & Patates Menü,IMG_3701
+2025-05-27,22:11,Popeyes,285.00,delivered,restaurant,1,Coca-Cola Fırsatı (Tavukburger® Fırsatı),IMG_3700
+2025-06-01,22:40,Paşa Döner,244.00,delivered,restaurant,1,Yemeksepeti Özel - Avantajlı Dürüm Büyük Menü,IMG_3700
+2025-06-03,12:06,Paşa Döner,237.00,delivered,restaurant,0,"Tam Ekmek (110 g), Eker Ayran (29 cl), Algida Maraş Usulü Cup Dondurma (100...",IMG_3700
+2025-07-05,13:35,Packet Burger,367.99,delivered,restaurant,0,Süper 3'lü Menü,IMG_3700
+2025-07-09,23:05,Kokoreççim,230.00,cancelled,restaurant,1,"Yarım Ekmek Arası Köfte, Ayran (30 cl.)",IMG_3700
+2025-07-09,23:45,Mersini Tantuni & Döner,230.00,delivered,restaurant,1,"Ekmek Arası Kaşarlı Tavuk Tantuni, Ayran (30 cl.)",IMG_3699
+2025-08-13,12:15,Packet Burger,355.99,delivered,restaurant,0,Süper 3'lü Menü,IMG_3699
+2025-08-30,16:15,Doyuyo,406.99,delivered,restaurant,0,Yemeksepeti Özel Menü,IMG_3699
+2025-08-30,16:24,Doyuyo,516.99,delivered,restaurant,0,Acılı Tenders Box,IMG_3699
+2025-09-14,15:54,Pidem,1530.99,cancelled,restaurant,0,"Karışık Pidem (45 cm.), Kuşbaşılı Pidem (45 cm.), Ayran (1 L.)",IMG_3699
+2025-09-19,12:20,Starbucks Coffee,118.99,delivered,restaurant,0,Iced Caramel Macchiato,IMG_3698
+2025-09-20,14:27,My Fried Chicken,691.99,delivered,restaurant,0,2'li Medium Burger Menü,IMG_3698
+2025-09-22,15:11,"Yemeksepeti Market, Kurtköy (İstanbul)",1014.34,delivered,market,0,"Damla Su Pompası 1 Adet, Fuse Tea Mango & Ananas Pet Şişe 1 L, Söke Un...",IMG_3698
+2025-09-24,20:50,My Fried Chicken,306.99,delivered,restaurant,0,Medium Burger Menü,IMG_3698
+2025-09-26,17:55,Cajun Corner,380.99,delivered,restaurant,0,"Cajun Mix Menü, Homemade Soğan Halkası (3 Adet), Mayonez",IMG_3698
+2025-09-26,23:43,"Yemeksepeti Market, Kurtköy (İstanbul)",370.28,delivered,market,1,"Balparmak Apitera Up Kırmızı Ginseng, Propolis, Guarana, Zencefil & Bal 7 x 7 g...",IMG_3697
+2025-10-01,16:11,"Yemeksepeti Market, Kurtköy (İstanbul)",417.24,delivered,market,0,"Perwoll Renkli Çamaşır Deterjanı 1.5 L, Persil Jel Gül Sıvı Çamaşır Deterjanı 26...",IMG_3697
+2025-10-02,14:22,Paşa Döner,195.49,delivered,restaurant,0,"Tam Ekmek (110 gr.), Eker Ayran (29 cl.), Çıtır Butlar (100 gr.)",IMG_3697
+2025-10-04,14:18,Burger Space,319.99,delivered,restaurant,0,"Klasik Smash Burger, Coca-Cola Zero Sugar (33 cl.)",IMG_3697
+2025-10-06,15:06,Starbucks Coffee,464.98,delivered,restaurant,0,"Iced Caramel Macchiato, White...",IMG_3696
+2025-10-06,19:20,Captain Kasap Döner,270.99,delivered,restaurant,0,"Tavuk Şiş, Coca-Cola (33 cl.)",IMG_3696
+2025-10-08,13:21,Saloon Burger,277.57,delivered,restaurant,0,Yemeksepeti Fırsat Menüsü,IMG_3696
+2025-10-09,12:36,Adile Sultan Ev Yemekleri,303.99,delivered,restaurant,0,Kayseri Ev Mantısı,IMG_3696
+2025-10-09,17:30,Peanut Waffle Belgium,219.97,delivered,restaurant,0,Special Waffle,IMG_3696
+2025-10-09,22:51,Komagene Etsiz Çiğ Köfte,145.98,delivered,restaurant,1,"Doritos'lu Ultra Mega Dürüm Menü, Danette Çikolatalı (100 g)",IMG_3695
+2025-10-12,21:40,Cajun Corner,370.99,delivered,restaurant,0,Cajun Mix Menü,IMG_3695
+2025-10-13,22:57,Yakamoz Tantunizade,229.18,delivered,restaurant,1,"Coca-Cola Fırsatı (Tavuk Tantuni Dürüm), Coca-Cola (33 cl.)",IMG_3695
+2025-10-15,15:25,Burger King,297.99,delivered,restaurant,0,Whopper® Menü,IMG_3695
+2025-10-17,19:54,Domino's Pizza,365.99,delivered,restaurant,0,Orta Boy Pizza + Sufle + Algida Dondurma (Algida Menüsü),IMG_3695
+2025-10-19,13:32,Starbucks Coffee,475.99,delivered,restaurant,0,Portakal Suyu,IMG_3694
+2025-10-22,14:40,Dürümle,305.99,delivered,restaurant,0,Pro Gamer Dürümle Menü,IMG_3694
+2025-10-27,13:11,Packet Burger,330.99,delivered,restaurant,0,Süper 2'li Menü,IMG_3694
+2025-10-27,23:11,Paşa Döner,305.99,cancelled,restaurant,1,"Algidalı Tam Menü, Eker Supangle (150 g)",IMG_3694
+2025-10-27,23:56,SR Döner,266.98,delivered,restaurant,1,SR Large Menü,IMG_3694
+2025-10-30,16:10,Domino's Pizza,355.99,delivered,restaurant,0,,IMG_3693
+2025-10-31,17:09,Köfteci Ailem,236.98,delivered,restaurant,0,"Ayran (30 cl.), 3/4 Ekmek Arası Köfte, Acı Köfte Sosu (150 gr.)",IMG_3693
+2025-10-31,23:18,Peanut Waffle Belgium,250.97,delivered,restaurant,1,Gurme Waffle,IMG_3693
+2025-11-01,20:17,Komagene Etsiz Çiğ Köfte,190.99,delivered,restaurant,0,"Çiğ Köfte (400 g), Komagene Ayran (27 cl)",IMG_3693
+2025-11-03,20:04,Packet Burger,365.99,delivered,restaurant,0,Süper 3'lü Menü,IMG_3693
+2025-11-05,21:06,My Fried Chicken,406.98,delivered,restaurant,0,Large Burger Menü,IMG_3692
+2025-11-07,20:28,Dürümle,305.99,delivered,restaurant,0,Pro Gamer Dürümle Menü,IMG_3692
+2025-11-08,14:54,Maydonoz Döner,285.98,delivered,restaurant,0,Algida Menüsü (Tavuk Döner Large Dürüm (45 cm.)),IMG_3692
+2025-11-08,18:31,Colombia Coffee,311.78,delivered,restaurant,0,"Fıstık Dalgası, Latte",IMG_3692
+2025-11-09,16:43,Şafak Pide & Lahmacun,225.99,delivered,restaurant,0,"Kuşbaşılı Kaşarlı Pide, Ayran (30 cl.)",IMG_3692
+2025-11-09,19:52,Peanut Waffle Belgium,219.97,delivered,restaurant,0,Gurme Waffle,IMG_3691
+2025-11-13,22:38,Starbucks Coffee,224.98,delivered,restaurant,1,Cold Brew,IMG_3691
+2025-11-15,22:00,One Tacos,291.98,delivered,restaurant,1,"Coca-Cola Fırsatı (Chicken Curry One Tacos), Su (50 cl.)",IMG_3691
+2025-11-17,12:28,Packet Burger,391.98,delivered,restaurant,0,Süper 3'lü Menü,IMG_3691
+2025-11-17,21:58,Köfteci Emmi,258.38,cancelled,restaurant,0,"3/4 Ekmek Arası Köfte, Ayran (27,5 cl.)",IMG_3691
+2025-11-17,22:25,Köfteci Emmi,258.38,delivered,restaurant,1,"3/4 Ekmek Arası Köfte, Ayran (27,5 cl.)",IMG_3690
+2025-11-18,11:22,"Yemeksepeti Market, Kurtköy (İstanbul)",397.94,delivered,market,0,"CP M Yumurta 6'lı 53-62 g, Namet 7/24 Macar Salam 60 g, Economia Pembe Do...",IMG_3690
+2025-11-19,18:49,Starbucks Coffee,249.98,delivered,restaurant,0,Iced Caramel Latte,IMG_3690
+2025-11-19,23:12,Dürümle,331.98,delivered,restaurant,1,Saran Lezzet Menüsü,IMG_3690
+2025-11-21,18:27,Domino's Pizza,365.99,delivered,restaurant,0,Orta Boy Pizza + Sufle + Algida Dondurma (Algida Menüsü),IMG_3690
+2025-11-23,15:46,Dürümle,331.98,delivered,restaurant,0,Saran Lezzet Menüsü,IMG_3689
+2025-11-23,21:17,Peanut Waffle Belgium,250.97,delivered,restaurant,0,Gurme Waffle,IMG_3689
+2025-11-24,18:24,My Fried Chicken,355.99,delivered,restaurant,0,Medium Burger Menü,IMG_3689
+2025-11-26,18:19,Cajun Corner,370.99,delivered,restaurant,0,Cajun Mix Menü,IMG_3689
+2025-11-27,22:08,Tatlı Station,281.93,cancelled,restaurant,1,Gurme Fıstık Mono Pasta (Dilim),IMG_3689
+2025-11-27,22:35,Balat Tatlıcısı,266.98,delivered,restaurant,1,Fıstık Gurme,IMG_3688
+2025-11-28,19:20,Domino's Pizza,365.99,delivered,restaurant,0,Orta Boy Pizza + Sufle + Algida Dondurma (Algida Menüsü),IMG_3688
+2025-11-30,18:17,Cajun Corner,660.99,delivered,restaurant,0,Cajun Avantaj Mix Menü (2 Kişilik),IMG_3688
+2025-12-03,21:43,Sosyete Tantuni,260.99,delivered,restaurant,0,"Özerhisar Ayran (30 cl.), Ekmek Arası Et Tantuni",IMG_3688
+2025-12-05,22:11,Burger Space,359.99,delivered,restaurant,1,"Tiftik Kaburga Smash Burger, Coca-Cola Zero Sugar (33 cl.)",IMG_3688
+2025-12-07,12:28,"Yemeksepeti Market, Kurtköy (İstanbul)",469.41,delivered,market,0,"Exotic Sıkma Portakal Suyu 750 ml, Raya Serbest Gezen Yumurta 8'li 53-62 g, Na...",IMG_3687
+2025-12-07,22:39,Komagene Etsiz Çiğ Köfte,200.98,delivered,restaurant,1,Doritos'lu Ultra Mega Dürüm Menü,IMG_3687
+2025-12-08,17:25,Packet Burger,399.98,delivered,restaurant,0,Süper 3'lü Menü,IMG_3687
+2025-12-08,21:57,Starbucks Coffee,259.98,delivered,restaurant,0,Vanilla Latte,IMG_3687
+2025-12-09,17:15,Adanalı Dürümcü Mert Kebap,417.10,cancelled,restaurant,0,"Urfa Dürüm, Sütaş Ayran (27,5 cl.)",IMG_3687
+2025-12-09,17:23,Arby's,295.99,delivered,restaurant,0,Arby's®'ten Süper Fırsat,IMG_3686
+2025-12-10,15:16,Domino's Pizza,275.99,delivered,restaurant,0,Orta Boy Pizza,IMG_3686
+2025-12-11,00:23,Yenişehir Tantuni,271.98,delivered,restaurant,1,"Ekmek Arası Et Tantuni, Ayran (17 cl.)",IMG_3686
+2025-12-12,19:41,Adile Sultan Ev Yemekleri,387.40,delivered,restaurant,0,"Tavuklu Yemek Menü, Ayran Cam Şişe (33 cl.)",IMG_3686
+2025-12-15,23:18,My Fried Chicken,294.99,delivered,restaurant,1,"Medium Burger Menü, Soda (20 cl.)",IMG_3686
+2025-12-16,18:00,Popeyes,300.00,delivered,restaurant,0,Algida Menüsü (Algida Keyif),IMG_3684
+2025-12-19,14:15,Tostçu Can Abi,199.00,delivered,restaurant,0,Ayvalık Tost,IMG_3684
+2025-12-19,16:55,My Fried Chicken,364.99,delivered,restaurant,0,"Large Burger Menü, Ranch Sos",IMG_3684
+2025-12-19,19:48,Saj Köy,270.00,delivered,restaurant,0,Double Shawerma Combo Menü,IMG_3684
+2025-12-20,22:56,Bereket Döner,206.00,delivered,restaurant,1,"Tam Ekmek Arası Tavuk Döner, İçim Ayran (27 cl.)",IMG_3684
+2025-12-21,17:59,Günaydın Köfte & Döner,345.00,delivered,restaurant,0,"İnegöl Köfte Tabağı, Ayran (27 cl.)",IMG_3682
+2025-12-22,22:41,Bereket Döner,412.00,delivered,restaurant,1,"Tam Ekmek Arası Tavuk Döner, İçim Ayran (27 cl.)",IMG_3682
+2025-12-23,22:12,Cajun Corner,375.00,delivered,restaurant,1,Cajun Mix Menü,IMG_3682
+2025-12-24,20:17,Domino's Pizza,370.00,delivered,restaurant,0,Orta Boy Pizza + Algida Dondurma + Coca-cola 33 cl. (Algida Menüsü),IMG_3682
+2025-12-25,22:40,Bereket Döner,177.95,delivered,restaurant,1,"Tavuk Döner Dürüm (L) (45 cm.), İçim Ayran (27 cl.), Cin Biber",IMG_3682
+2025-12-26,21:47,Saj Köy,300.00,delivered,restaurant,0,Double Shawerma Combo Menü,IMG_3681
+2025-12-27,22:29,Peanut Waffle Belgium,228.98,delivered,restaurant,1,Special Waffle,IMG_3681
+2025-12-29,21:53,"Yemeksepeti Market, Kurtköy (İstanbul)",290.02,delivered,market,0,"Lipton Bardak Poşet Bitki Çayı Ihlamur 20'li, Economia Mandalina 800 g, Maste...",IMG_3681
+2025-12-30,23:13,Hüseyin Chef Zırh Kebap,440.00,delivered,restaurant,1,"Sarma Beyti Kebap, Ayran (30 cl.)",IMG_3681
+2025-12-31,17:33,Adile Sultan Ev Yemekleri,312.00,delivered,restaurant,0,"Yemeksepeti Özel Menü, Ayran Cam Şişe (33 cl.), Sade Ekmek",IMG_3680
+2026-01-01,20:23,Paşa Döner,230.00,delivered,restaurant,0,Öğrenci Menü,IMG_3680
+2026-01-02,18:41,Adile Sultan Ev Yemekleri,361.90,delivered,restaurant,0,Tavuklu Yemek Menü,IMG_3680
+2026-01-03,19:23,Öz Urfa Kebap & Lahmacun,258.40,delivered,restaurant,0,"Ayran (30 cl.), Urfa Dürüm",IMG_3680
+2026-01-05,20:05,Adile Sultan Ev Yemekleri,319.40,delivered,restaurant,0,Tavuklu Yemek Menü,IMG_3680
+2026-01-05,22:53,Gaziantep Baklava Yaşar Usta,754.99,delivered,restaurant,1,Midye Baklava (500 gr.),IMG_3679
+2026-01-07,19:38,Bereket Döner,290.25,delivered,restaurant,0,"Tam Ekmek Arası Et Döner, İçim Ayran (27 cl.)",IMG_3679
+2026-01-08,19:29,Saloon Burger,261.99,delivered,restaurant,0,Mega Chicken Burger + 4'lü Soğan Halkası,IMG_3679
+2026-01-09,20:02,Domino's Pizza,260.00,delivered,restaurant,0,"Orta Boy Pizza + Sufle + Algida Dondurma (Algida Menüsü), Yoğurtlu Sos",IMG_3679
+2026-01-10,22:49,Dürümle,364.99,delivered,restaurant,1,Lezzette Kebap Menü,IMG_3679
+2026-01-11,18:36,Captain Kasap Döner,271.99,delivered,restaurant,0,"Tam Ekmek Arası Izgara Köfte, Ayran (30 cl.)",IMG_3678
+2026-01-12,13:14,Tosthane,189.00,delivered,restaurant,0,Bazlama Karışık Tost,IMG_3678
+2026-01-12,20:59,Burger King,405.00,delivered,restaurant,0,Whopper® Menü,IMG_3678
+2026-01-13,14:40,Domino's Pizza,220.00,delivered,restaurant,0,"Orta Boy Pizza, Yoğurtlu Sos",IMG_3678
+2026-01-15,13:26,Packet Burger,360.00,delivered,restaurant,0,Süper 3'lü Menü,IMG_3678
+2026-01-20,14:41,Komagene Etsiz Çiğ Köfte,190.00,delivered,restaurant,0,Ultra Mega Dürüm Menü,IMG_3677
+2026-01-25,17:56,Domino's Pizza,270.00,delivered,restaurant,0,Orta Boy Pizza + Algida Dondurma + Coca-cola 33 cl. (Algida Menüsü),IMG_3677
+2026-01-30,13:49,Packet Burger,374.99,delivered,restaurant,0,Süper 3'lü Menü,IMG_3677
+2026-02-09,20:28,Bereket Döner,356.95,delivered,restaurant,0,Coca Cola Fırsatı (Large Tavuk Döner Dürüm Menü),IMG_3677
+2026-02-10,14:33,Masha Sandwich & Bazlama,299.99,delivered,restaurant,0,Kavurmalı & Kaşarlı Tost,IMG_3677
+2026-02-10,19:42,Adile Sultan Ev Yemekleri,334.00,delivered,restaurant,0,"Yemeksepeti Özel Menü, Adile Sultan Gazozu (25 cl.)",IMG_3676
+2026-02-11,12:03,Pizza Bulls,254.90,delivered,restaurant,0,"Orta Boy Pizza + Kutu İçecek + Sos, Ketçap",IMG_3676
+2026-02-11,21:42,Burger King,300.00,delivered,restaurant,0,Kral İkili,IMG_3676
+2026-02-15,19:47,Chn Döner,350.00,delivered,restaurant,0,Tombik Döner Menü,IMG_3676
+2026-02-17,15:57,Bereket Döner,415.25,delivered,restaurant,0,"Tam Ekmek Arası Et Döner, İçim Ayran (27 cl.)",IMG_3676
+2026-02-19,18:39,Dürümle,319.99,delivered,restaurant,0,Cheddar Lezzetli Tavuk Menü,IMG_3675
+2026-02-20,12:09,Tostçu Can Abi,208.99,delivered,restaurant,0,Ayvalık Tost,IMG_3675
+2026-02-21,13:59,Burger King,280.00,delivered,restaurant,0,"Benim Üçlüm, Algida Mini Nogger (60 ml)",IMG_3675
+2026-02-21,20:14,Adile Sultan Ev Yemekleri,334.00,delivered,restaurant,0,"Yemeksepeti Özel Menü, Ayran (27 cl.)",IMG_3675
+2026-02-21,23:50,Granny's Waffles & Kumpir,250.00,delivered,restaurant,1,Waffle Bowl (Orta Boy),IMG_3675
+2026-02-22,21:46,Komagene Etsiz Çiğ Köfte,150.00,delivered,restaurant,0,"Doritos'lu Ultra Mega Dürüm Menü, Kazandibi, Eti Puf Kakaolu (18 g)",IMG_3674
+2026-02-23,11:06,Tosthane,182.99,delivered,restaurant,0,"Karışık Tost, Su (50 cl.)",IMG_3674
+2026-02-23,17:43,Şafak Pide & Lahmacun,289.99,delivered,restaurant,0,"Kuşbaşılı Kaşarlı Pide, Ayran (30 cl.), Domates Söğüş (1 Kişilik)",IMG_3674
+2026-02-27,21:28,Olimpiyat Kokoreç,284.99,delivered,restaurant,0,"Yarım Ekmek Arası Köfte, Midye Dolma (Adet), Ayran (30 cl.)",IMG_3674
+2026-03-03,15:33,McDonald's,264.99,delivered,restaurant,0,,IMG_3673
+2026-03-03,19:20,"Yemeksepeti Market, Kurtköy (İstanbul)",346.94,delivered,market,0,"Red Bull Enerji İçeceği Şeftali 250 ml, Eti Canga Yer Fıstıklı Çikolata 45 g, Eti Alas...",IMG_3673
+2026-03-06,12:02,Tostçu Can Abi,275.19,delivered,restaurant,0,Can Abi Bomba Tost,IMG_3673
+2026-03-07,19:29,Dürümle,315.99,delivered,restaurant,0,Cheddar Lezzetli Tavuk Menü,IMG_3673
+2026-03-08,12:45,Masha Sandwich & Bazlama,343.74,delivered,restaurant,0,Kavurmalı & Kaşarlı Tost,IMG_3673
+2026-03-09,17:48,Elvan Sofrası,319.99,delivered,restaurant,0,Tam Ekmek Arası Et Döner Menü,IMG_3672
+2026-03-10,17:19,McDonald's,409.99,delivered,restaurant,0,Ramazan Menüsü,IMG_3672
+2026-03-12,19:28,Pidem,299.99,delivered,restaurant,0,Karışık Menüm,IMG_3672
+2026-03-13,13:52,Doyuyo,379.99,delivered,restaurant,0,Yemeksepeti Özel Menü,IMG_3672
+2026-03-14,13:47,Packet Burger,767.99,delivered,restaurant,0,"Süper 3'lü Menü, Ramazan Menüsü (Tavuk Sever), Ranch Sos, Nugget (6'lı)",IMG_3672
+2026-03-14,17:44,Always Waffle,386.80,delivered,restaurant,0,Always Bowl,IMG_3671
+2026-03-15,16:49,Hacıoğlu,381.99,delivered,restaurant,0,"Lahmacun, Ayran (27,5 cl.)",IMG_3671
+2026-03-16,17:21,Dürümle,419.99,delivered,restaurant,0,Ramazana Özel Menü 2,IMG_3671
+2026-03-16,21:41,Gazihan Baklava,254.99,cancelled,restaurant,0,"Fıstıklı Midye Baklava (250 gr.), Sarıyer Limonata (1 L.)",IMG_3671
+2026-03-16,21:45,Sütlüce Kadayıf,376.99,cancelled,restaurant,0,Fıstıklı Burma Kadayıf,IMG_3671
+2026-03-16,22:01,Helvacı Ali 1900 (Lens),374.99,delivered,restaurant,1,Dondurmalı Cennet Çamuru (250 gr.),IMG_3670
+2026-03-18,11:23,Masha Sandwich & Bazlama,298.74,delivered,restaurant,0,Karışık Tost,IMG_3670
+2026-03-18,17:28,Popeyes,454.99,delivered,restaurant,0,Maxi XL Menü,IMG_3670
+2026-03-20,16:19,Saloon Burger,369.99,delivered,restaurant,0,Ramazan Menüsü 1,IMG_3670
+2026-03-21,16:51,Köseoğlu Hatay Dürüm Evi,384.99,delivered,restaurant,0,"Ayran (30 cl.), Urfa Dürüm, Mercimek Çorbası",IMG_3670
+2026-04-08,23:48,Komagene Etsiz Çiğ Köfte,219.99,delivered,restaurant,1,"Doritos'lu Ultra Mega Dürüm Menü, Komagene Profiterol (120 g), Eti Canga...",IMG_3669
+2026-04-10,21:53,Burger King,350.00,delivered,restaurant,0,Coca-Cola Fırsatı (Maç Menüsü),IMG_3669
+2026-04-14,14:55,Altın Şiş Kebap & Lahmacun,945.00,delivered,restaurant,0,"3'lü Lahmacun Menü, Ayran (30 cl.)",IMG_3669
+2026-04-15,15:31,Domino's Pizza,270.00,delivered,restaurant,0,Orta Boy Pizza + Paketosla (10'lu Çıtır Tavuk Topları + Küçük Boy Patates),IMG_3669
+2026-04-15,21:21,Pasta Şutta Makarna & Fast Food,284.99,delivered,restaurant,0,Fettuccine Alfredo,IMG_3669
+2026-04-15,23:57,"Yemeksepeti Market, Kurtköy (İstanbul)",1329.41,delivered,market,1,"Macromax Extra Güçlü Çöp Torbası Orta Boy 15'li, Beypazarı Doğal Maden Suyu...",IMG_3667
+2026-04-18,14:48,Domino's Pizza,360.00,delivered,restaurant,0,Orta Boy Pizza + Paketosla (10'lu Çıtır Tavuk Topları + Küçük Boy Patates),IMG_3667
+2026-04-20,22:03,"Yemeksepeti Market, Kurtköy (İstanbul)",326.63,delivered,market,1,"Sütaş Kaymaksız Yoğurt 1 kg, Knorr Nane 25 g, Green Life Kekik 25 g, Lay's Deniz...",IMG_3667
+2026-04-24,22:19,Komagene Etsiz Çiğ Köfte,212.49,delivered,restaurant,1,"Doritos'lu Ultra Mega Dürüm Menü, Tiramisu (80 g), Eti Brownie Gold Vişnel...",IMG_3667
+2026-04-28,20:35,Köseoğlu Hatay Dürüm Evi,337.50,delivered,restaurant,0,Urfa Dürüm (Double),IMG_3665
+2026-05-01,21:42,Komagene Etsiz Çiğ Köfte,205.00,delivered,restaurant,0,"Doritos'lu Ultra Mega Dürüm Menü, Burger Sos (16 g)",IMG_3665
+2026-05-02,22:23,Cadı'nın Evi,330.00,delivered,restaurant,1,Mahbube,IMG_3665
+2026-05-03,16:09,Altın Şiş Kebap & Lahmacun,380.50,delivered,restaurant,0,"Izgara Tavuk Şiş, Soda (20 cl.)",IMG_3665
+2026-05-10,19:16,Elvan Sofrası,250.00,delivered,restaurant,0,3'lü Lahmacun Menü,IMG_3665
+2026-05-12,19:18,Pan Chefly,254.75,delivered,restaurant,0,Kremalı Mantar Soslu Tavuk,IMG_3663
+2026-05-14,11:01,Starbucks Coffee,260.00,delivered,restaurant,0,"Hindi Füme Jambonlu, Fresh Orange Juice",IMG_3663
+2026-05-14,19:26,Packet Burger,605.00,cancelled,restaurant,0,"Packet Burger, Süper 3'lü Menü",IMG_3663
+2026-05-14,19:58,Packet Burger,605.00,delivered,restaurant,0,"Süper 3'lü Menü, Packet Burger",IMG_3663
+2026-05-17,13:38,Köseoğlu Hatay Dürüm Evi,201.25,delivered,restaurant,0,"Urfa Dürüm (Double), Ayran (30 cl.)",IMG_3663
+2026-05-18,10:57,Starbucks Coffee,260.00,delivered,restaurant,0,"Hindi Füme Jambonlu, Fresh Orange Juice",IMG_3662
+2026-05-18,16:59,Pasta Şutta Makarna & Fast Food,340.00,delivered,restaurant,0,Fettuccine Alfredo,IMG_3662
+2026-05-20,11:39,Starbucks Coffee,265.00,delivered,restaurant,0,"Hindi Füme Jambonlu, Fresh Orange Juice, Su",IMG_3662
+2026-05-21,11:13,Simit Sarayı,190.00,delivered,restaurant,0,Jambonlu Puf Sandviç,IMG_3662
+2026-05-23,09:49,Starbucks Coffee,285.00,delivered,restaurant,0,,IMG_3661
+2026-05-24,11:07,Göçmen Börekçisi,220.00,delivered,restaurant,0,"Kıymalı Göçmen Böreği (230 gr.), Fuse Tea (33 cl.)",IMG_3661
+2026-05-24,23:20,Kuspa Fırın,208.00,delivered,restaurant,1,"Çikolata Çilekli Pasta (Adet), Elmalı Pie",IMG_3661
+2026-05-26,08:24,Starbucks Coffee,535.00,delivered,restaurant,0,"Fresh Orange Juice, Hindi Füme Jambonlu",IMG_3661
+2026-05-27,22:32,Komagene Etsiz Çiğ Köfte,200.00,delivered,restaurant,1,Doritos'lu Ultra Mega Dürüm Menü,IMG_3661
+2026-05-30,20:52,Packet Burger,385.00,delivered,restaurant,0,Süper 3'lü Menü,IMG_3659
+2026-05-31,21:21,Seccocafe Production Kitchen,260.00,delivered,restaurant,0,"Chicken Alfredo Fettuccine, Ev Yapımı Limonata",IMG_3659
+2026-06-02,22:04,Always Waffle,208.31,delivered,restaurant,1,"Special Bowl, Su (50 cl)",IMG_3659
+2026-06-05,21:06,Kerimoğlu Kebap,648.75,delivered,restaurant,0,"Fırında Beyti Kebap, Ayran (30 cl.)",IMG_3659
+2026-06-09,18:19,Dürümle,325.00,delivered,restaurant,0,Pro Gamer Dürümle Menü,IMG_3657
+2026-06-10,19:32,Terra Pizza,315.00,delivered,restaurant,0,Bol Bol Menü - Orta,IMG_3657
+2026-06-14,17:08,Packet Burger,203.00,delivered,restaurant,0,"Süper 3'lü Menü, Ranch Sos",IMG_3657
+2026-06-14,20:48,Naes Chocolate,404.00,delivered,restaurant,0,"Merry Berry, Strawberry Milkshake",IMG_3657
+2026-06-18,23:37,Komagene Etsiz Çiğ Köfte,270.00,delivered,restaurant,1,"Doritos'lu Ultra Mega Dürüm Menü, Ultra Mega Dürüm Menü, Kızılay Sade Soda (...",IMG_3657
+2026-06-19,17:26,Elvan Sofrası,285.00,delivered,restaurant,0,Tam Ekmek Arası Et Döner Menü,IMG_3655
+2026-06-20,11:29,Starbucks Coffee,285.00,delivered,restaurant,0,"Fresh Orange Juice, Hindi Füme Jambonlu",IMG_3655
+2026-07-26,23:52,@ Tantuni,280.00,delivered,restaurant,1,"Yarım Ekmek Arası Tavuk Tantuni, Ayran (30 cl.)",IMG_3655
+2026-07-30,19:39,"Yemeksepeti Market, Sabiha Gökçen (İstanbul)",741.45,delivered,market,0,"Sushida California Roll Sushi 205 g, Biscolata Mood Bisküvi 125 g, Master N...",IMG_3655
+2026-07-31,16:43,Burger Smash,358.99,delivered,restaurant,0,Mushroom Smash Burger,IMG_3654
+2026-08-05,13:35,Packet Burger,429.99,delivered,restaurant,0,Süper 3'lü Menü,IMG_3654
+2026-08-11,12:19,Starbucks Coffee,333.99,delivered,restaurant,0,Orange Mango Starbucks Refresha,IMG_3654
+2026-08-12,13:57,Köseoğlu Hatay Dürüm Evi,385.00,delivered,restaurant,0,"Şefin Urfa Dürümü (Acısız), Ayran (30 cl.)",IMG_3654
+2026-08-13,17:35,Olimpiyat Kokoreç,329.99,delivered,restaurant,0,"3/4 Ekmek Arası Köfte, Ayran (30 cl.), Midye Dolma (Adet)",IMG_3653
+2026-08-13,23:36,Komagene Etsiz Çiğ Köfte,259.99,delivered,restaurant,1,"Doritos'lu Ultra Mega Dürüm Menü, Burger Sos (16 g)",IMG_3653
+2026-08-14,09:58,Starbucks Coffee,433.99,delivered,restaurant,0,"Fresh Orange Juice, Hindi Füme Jambonlu, Su",IMG_3653
+2026-08-18,16:16,Saloon Burger,354.99,delivered,restaurant,0,2'li Burger Menü,IMG_3653
+2026-09-21,14:04,Simit Sarayı,334.99,delivered,restaurant,0,"Jambonlu Puf Sandviç, Cappy Vişne (33 cl.)",IMG_3651
+2026-09-26,13:58,Pasta Şutta Makarna & Fast Food,300.00,delivered,restaurant,0,Fettuccine Alfredo,IMG_3651
+2026-09-27,14:50,Antep Nan Pide,408.00,delivered,restaurant,0,Antep Lahmacun,IMG_3651
+2026-10-02,13:00,Mantı Hane,419.99,delivered,restaurant,0,Çıtır Mantı,IMG_3651
+2026-10-04,00:41,Komagene Etsiz Çiğ Köfte,204.99,delivered,restaurant,1,Doritos'lu Çiğ Köfte Dürüm Menü,IMG_3650
+2026-10-31,13:04,Starbucks Coffee,321.99,delivered,restaurant,0,Hindi Füme Jambonlu,IMG_3650
+2026-11-01,10:01,"Yemeksepeti Market, Sabiha Gökçen (İstanbul)",409.44,delivered,market,0,"Bahçıvan Dilimli Tost Peyniri 500 g, La Lorraine Sokak Simidi 90 g, Exotic Sıkm...",IMG_3650
+2026-11-28,11:29,Starbucks Coffee,438.99,delivered,restaurant,0,"Hindi Füme Jambonlu, Toffee Nut Latte, Caramel Waffle",IMG_3650

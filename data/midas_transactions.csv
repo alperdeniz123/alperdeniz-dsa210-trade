@@ -1,0 +1,154 @@
+date,ticker,type,order_type,currency,amount,status,note,raw_description
+2023-07-04,ASTOR,buy,market,TRY,67.7,done,,ASTOR piyasa alış
+2023-07-04,FROTO,buy,market,TRY,1530.0,done,,FROTO piyasa alış
+2023-07-04,,deposit,,TRY,1600.0,done,,TL aktarma
+2023-07-17,NVDA,buy,market,USD,73.0,done,,NVDA piyasa alış
+2023-07-17,,deposit,,USD,75.0,done,,USD aktarma
+2023-07-19,,deposit,,USD,11.23,done,,USD aktarma
+2023-08-14,,fee_refund,,TRY,0.67,done,,Komisyon iadesi
+2023-08-29,,withdrawal,,USD,11.73,done,,USD çekme
+2023-09-28,NVDA,dividend,,USD,0.01,done,,NVDA USD temettü
+2023-11-01,FROTO,dividend,,TRY,53.57,done,,FROTO TL temettü
+2023-12-28,NVDA,dividend,,USD,0.01,done,,NVDA USD temettü
+2024-02-12,LLY,buy,limit,USD,740.0,done,,LLY limit alış
+2024-02-12,LLY,buy,market,,,cancelled,,LLY piyasa alış
+2024-02-12,AVGO,buy,limit,USD,1278.85,done,,AVGO limit alış
+2024-02-12,,deposit,,USD,2041.73,done,,USD aktarma
+2024-02-13,,withdrawal,,USD,19.9,done,,USD çekme
+2024-03-02,,deposit,,USD,800.0,done,,USD aktarma
+2024-03-04,AAPL,buy,market,USD,19.14,done,,AAPL piyasa alış
+2024-03-04,AVGO,buy,market,USD,776.17,done,,AVGO piyasa alış
+2024-03-08,LLY,dividend,,USD,1.04,done,,LLY USD temettü
+2024-03-27,NVDA,dividend,,USD,0.01,done,,NVDA USD temettü
+2024-04-01,AVGO,dividend,,USD,6.52,done,,AVGO USD temettü
+2024-04-08,FROTO,dividend,,TRY,77.94,done,,FROTO TL temettü
+2024-04-16,,deposit,,USD,670.0,done,,USD aktarma
+2024-04-19,AVGO,buy,market,USD,668.19,done,,AVGO piyasa alış
+2024-04-29,,fx_usd_to_try,,USD,9.59,done,,USD/TL satış
+2024-04-30,TTE,buy,,TRY,365.49,done,,TTE fon alış
+2024-05-15,,withdrawal,,TRY,71.0,done,,TL çekme
+2024-05-16,AAPL,dividend,,USD,0.03,done,,AAPL USD temettü
+2024-06-10,LLY,dividend,,USD,1.04,done,,LLY USD temettü
+2024-06-14,ASML,buy,limit,USD,4466.0,done,,ASML limit alış
+2024-06-14,AAPL,sell,market,USD,23.48,done,,AAPL piyasa satış
+2024-06-14,LLY,sell,limit,USD,884.0,done,,LLY limit satış
+2024-06-14,AVGO,sell,limit,USD,3563.45,done,,AVGO limit satış
+2024-06-14,AVGO,sell,limit,,,expired,,AVGO limit satış
+2024-06-17,ASML,sell,limit,USD,3138.0,done,,ASML limit satış
+2024-06-17,ASML,sell,limit,USD,1442.51,done,,ASML limit satış
+2024-06-18,AVGO,sell,limit,,,cancelled,,AVGO limit satış
+2024-06-18,AVGO,buy,limit,USD,4476.0,done,,AVGO limit alış
+2024-06-19,AVGO,sell,limit,,,expired,,AVGO limit satış
+2024-06-28,AVGO,dividend,,USD,10.33,done,,AVGO USD temettü
+2024-06-28,NVDA,dividend,,USD,0.02,done,,NVDA USD temettü
+2024-07-15,AVGO,split,,,,done,1:10,AVGO hisse bölünmesi
+2024-07-24,ASTOR,sell,market,TRY,97.05,done,,ASTOR piyasa satış
+2024-07-24,FROTO,sell,market,TRY,2042.0,done,,FROTO piyasa satış
+2024-07-26,,withdrawal,,TRY,2138.0,done,,TL çekme
+2024-07-31,NVDA,sell,limit,USD,191.05,done,,NVDA limit satış
+2024-07-31,AVGO,sell,limit,USD,3979.21,done,,AVGO limit satış
+2024-08-05,,withdrawal,,USD,60.0,done,,USD çekme
+2024-08-23,,fx_usd_to_try,,USD,74.53,done,,USD/TL satış
+2024-08-24,,withdrawal,,TRY,2500.0,done,,TL çekme
+2024-09-05,,interest,,USD,2.76,done,,USD nema getirisi
+2024-09-06,AVGO,buy,limit,USD,4144.37,done,,AVGO limit alış
+2024-09-06,AVGO,buy,limit,,,cancelled,,AVGO limit alış
+2024-09-11,AVGO,sell,limit,USD,4566.34,done,,AVGO limit satış
+2024-09-26,,withdrawal,,TRY,2100.0,done,,TL çekme
+2024-09-26,,fx_usd_to_try,,USD,66.03,done,,USD/TL satış
+2024-10-01,TTE,sell,,TRY,304.09,done,,TTE fon satış
+2024-10-04,,interest,,USD,11.14,done,,USD nema getirisi
+2024-10-10,,withdrawal,,TRY,400.0,done,,TL çekme
+2024-10-11,,withdrawal,,TRY,600.0,done,,TL çekme
+2024-10-11,,fx_usd_to_try,,USD,17.82,done,,USD/TL satış
+2024-11-06,,interest,,USD,13.55,done,,USD nema getirisi
+2024-11-06,,withdrawal,,TRY,3000.0,done,,TL çekme
+2024-11-06,,fx_usd_to_try,,USD,88.71,done,,USD/TL satış
+2024-11-13,,withdrawal,,TRY,1500.0,done,,TL çekme
+2024-11-13,,fx_usd_to_try,,USD,44.21,done,,USD/TL satış
+2024-12-04,AVGO,buy,market,USD,4371.2,done,,AVGO piyasa alış
+2024-12-05,,interest,,USD,12.84,done,,USD nema getirisi
+2024-12-13,NVDA,buy,limit,USD,5622.96,done,,NVDA limit alış
+2024-12-13,AVGO,sell,limit,USD,41.32,done,,AVGO limit satış
+2024-12-13,AVGO,sell,limit,USD,5573.23,done,,AVGO limit satış
+2024-12-16,NVDA,sell,market,USD,60.0,done,,NVDA piyasa satış
+2024-12-17,,withdrawal,,TRY,2030.0,done,,TL çekme
+2024-12-17,,fx_usd_to_try,,USD,58.5,done,,USD/TL satış
+2024-12-23,NVDA,sell,market,USD,60.0,done,,NVDA piyasa satış
+2024-12-24,,fx_usd_to_try,,USD,58.5,done,,USD/TL satış
+2025-01-03,,withdrawal,,TRY,2000.0,done,,TL çekme
+2025-01-03,NVDA,sell,limit,USD,55.65,done,,NVDA limit satış
+2025-01-07,,interest,,USD,1.27,done,,USD nema getirisi
+2025-01-08,,withdrawal,,TRY,1969.0,done,,TL çekme
+2025-01-08,,fx_usd_to_try,,USD,55.43,done,,USD/TL satış
+2025-03-03,NVDA,sell,limit,USD,86.38,done,,NVDA limit satış
+2025-03-05,,withdrawal,,TRY,3049.99,done,,TL çekme
+2025-03-05,,fx_usd_to_try,,USD,84.89,done,,USD/TL satış
+2025-03-24,NVDA,sell,market,USD,55.0,done,,NVDA piyasa satış
+2025-04-02,NVDA,dividend,,USD,0.4,done,,NVDA USD temettü
+2025-04-07,,withdrawal,,TRY,2018.79,done,,TL çekme
+2025-04-07,,fx_usd_to_try,,USD,53.82,done,,USD/TL satış
+2025-04-30,NVDA,sell,market,USD,52.0,done,,NVDA piyasa satış
+2025-05-01,,fx_usd_to_try,,USD,50.5,done,,USD/TL satış
+2025-05-05,,withdrawal,,TRY,1919.07,done,,TL çekme
+2025-05-29,NVDA,sell,market,USD,50.0,done,,NVDA piyasa satış
+2025-05-30,,withdrawal,,TRY,1878.98,done,,TL çekme
+2025-05-30,,fx_usd_to_try,,USD,48.5,done,,USD/TL satış
+2025-07-03,NVDA,dividend,,USD,0.32,done,,NVDA USD temettü
+2025-07-14,,deposit,,USD,4800.0,done,,USD aktarma
+2025-07-15,NVDA,buy,limit,USD,6120.0,done,,NVDA limit alış
+2025-07-15,NVDA,sell,limit,USD,345.1,done,,NVDA limit satış
+2025-07-15,NVDA,sell,limit,USD,6352.73,done,,NVDA limit satış
+2025-07-17,TSM,buy,limit,USD,5372.16,done,,TSM limit alış
+2025-08-07,TSM,sell,limit,USD,60.93,done,,TSM limit satış
+2025-08-11,,withdrawal,,TRY,2393.57,done,,TL çekme
+2025-08-11,,fx_usd_to_try,,USD,59.44,done,,USD/TL satış
+2025-10-02,NVDA,dividend,,USD,0.29,done,,NVDA USD temettü
+2025-10-09,TSM,dividend_reinvest,,USD,13.97,done,,TSM temettü geri yatırımı
+2025-10-09,TSM,dividend,,USD,13.97,done,,TSM USD temettü
+2025-12-26,NVDA,dividend,,USD,0.29,done,,NVDA USD temettü
+2026-01-08,TSM,dividend_reinvest,,USD,13.55,done,,TSM temettü geri yatırımı
+2026-01-08,TSM,dividend,,USD,13.55,done,,TSM USD temettü
+2026-01-16,TSM,buy,limit,USD,404.08,done,,TSM limit alış
+2026-01-16,GARAN,buy,limit,TRY,9880.8,done,,GARAN limit alış
+2026-01-16,,deposit,,TRY,10000.0,done,,TL aktarma
+2026-01-16,,deposit,,USD,405.0,done,,USD aktarma
+2026-02-04,AKBNK,buy,market,TRY,4613.65,done,,AKBNK piyasa alış
+2026-02-04,PAHOL,buy,market,TRY,5370.0,done,,PAHOL piyasa alış
+2026-02-04,,deposit,,TRY,10000.0,done,,TL aktarma
+2026-03-26,AKBNK,dividend_reinvest,,TRY,68.6,done,,AKBNK temettü geri yatırımı
+2026-03-26,AKBNK,dividend,,TRY,99.19,done,,AKBNK TL temettü
+2026-04-01,NVDA,dividend,,USD,0.29,done,,NVDA USD temettü
+2026-04-07,GARAN,dividend_reinvest,,TRY,260.8,done,,GARAN temettü geri yatırımı
+2026-04-07,GARAN,dividend,,TRY,308.9,done,,GARAN TL temettü
+2026-04-08,TSM,buy,limit,USD,4995.93,done,,TSM limit alış
+2026-04-08,NVDA,buy,limit,USD,5001.36,done,,NVDA limit alış
+2026-04-08,,deposit,,USD,10000.0,done,,USD aktarma
+2026-04-09,TSM,dividend_reinvest,,USD,16.9,done,,TSM temettü geri yatırımı
+2026-04-09,TSM,dividend,,USD,16.9,done,,TSM USD temettü
+2026-06-16,,deposit,,USD,4900.0,done,,USD aktarma
+2026-06-17,ORCL,buy,limit,USD,1533.52,done,,ORCL limit alış
+2026-06-17,ORCL,buy,limit,USD,3363.48,done,,ORCL limit alış
+2026-06-22,,deposit,,USD,5000.0,done,,USD aktarma
+2026-06-23,TSM,buy,limit,USD,4998.5,done,,TSM limit alış
+2026-06-26,NVDA,dividend,,USD,12.67,done,,NVDA USD temettü
+2026-06-29,NVDA,dividend_reinvest,,USD,12.67,done,,NVDA temettü geri yatırımı
+2026-07-09,TSM,dividend,,USD,27.18,done,,TSM USD temettü
+2026-07-10,TSM,dividend_reinvest,,USD,27.18,done,,TSM temettü geri yatırımı
+2026-07-24,ORCL,dividend,,USD,10.5,done,,ORCL USD temettü
+2026-07-27,ORCL,dividend_reinvest,,USD,10.5,done,,ORCL temettü geri yatırımı
+2026-08-12,,withdrawal,,TRY,16735.75,done,,TL çekme
+2026-08-12,,instant_cash,,TRY,16521.51,done,,Anında nakit
+2026-08-12,NVDA,sell,market,USD,223.39,done,,NVDA piyasa satış
+2026-08-12,AKBNK,sell,market,TRY,3620.7,done,,AKBNK piyasa satış
+2026-08-12,PAHOL,sell,market,TRY,3900.0,done,,PAHOL piyasa satış
+2026-08-12,GARAN,sell,market,TRY,9088.0,done,,GARAN piyasa satış
+2026-08-17,,withdrawal,,USD,220.0,done,,USD çekme
+2026-09-11,,deposit,,TRY,1800.0,done,,TL aktarma
+2026-09-14,NETGL,ipo,,TRY,1429.12,remainder_expired,,NETGL halka arz
+2026-10-01,NVDA,dividend_reinvest,,USD,12.48,done,,NVDA temettü geri yatırımı
+2026-10-01,NVDA,dividend,,USD,12.48,done,,NVDA USD temettü
+2026-10-08,TSM,dividend_reinvest,,USD,41.57,done,,TSM temettü geri yatırımı
+2026-10-08,TSM,dividend,,USD,41.57,done,,TSM USD temettü
+2026-10-23,ORCL,dividend_reinvest,,USD,10.53,done,,ORCL temettü geri yatırımı
+2026-10-23,ORCL,dividend,,USD,10.53,done,,ORCL USD temettü
